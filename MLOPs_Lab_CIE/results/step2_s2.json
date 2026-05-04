@@ -1,0 +1,13 @@
+{
+    "search_type": "random",
+    "n_folds": 5,
+    "total_trials": 18,
+    "best_params": {
+        "n_estimators": 50,
+        "max_depth": null,
+        "min_samples_split": 2
+    },
+    "best_mae": 6.561279999999987,
+    "best_cv_mae": 14.659629999999998,
+    "parent_run_name": "tuning-testgenai"
+}

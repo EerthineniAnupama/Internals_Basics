@@ -1,0 +1,7 @@
+{
+    "registered_model_name": "testgenai-coverage-pct-predictor",
+    "version": 1,
+    "run_id": "cf66d526c4ac4657940efe9a1b9d4155",
+    "source_metric": "rmse",
+    "source_metric_value": 4.689335352298592
+}
